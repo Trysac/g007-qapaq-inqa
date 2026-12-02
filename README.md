@@ -127,7 +127,7 @@ Unity -batchmode -quit -projectPath . -executeMethod QapaqInqa.EditorTools.Proje
 
 ## History
 
-This started in 2021 as a university homework (UTP) built on the TileVania project of the
+This started in 2021 as a university homework built on the TileVania project of the
 GameDev.tv *Complete Unity 2D Developer* course, with Unity 2020.1, Asset Store art and a
 Spanish plot about the trials of Inti. A video of that version is on
 [YouTube](https://youtu.be/lrVdVdEk6zU). It was upgraded to Unity 6, the store assets and the
